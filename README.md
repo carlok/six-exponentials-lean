@@ -74,6 +74,16 @@ Landrun, then checks that `Solution` proves exactly the statement of
 `Challenge` with only the permitted axioms. Landrun's sandbox uses Linux
 Landlock, so this step does not run on macOS; CI runs it on Ubuntu.
 
+## Used by
+
+- [PALOMAR-2026-12-07-000056](https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000056&version=1),
+  by Skyler Niedzielski: the Alaoglu–Erdős theorems on colossally abundant
+  numbers. [The repository](https://github.com/ChironTheCentaur/rh-lab-ca-maximizers)
+  includes this proof unmodified, at commit `b42d65b`, and applies it to show
+  that two consecutive colossally abundant numbers have a ratio that is a prime
+  or a product of two distinct primes, and that for each ε > 0 at most four
+  integers n > 1 maximise σ(n)/n^(1+ε).
+
 ## How it was made
 
 Claude agents (Anthropic) wrote the Lean proofs and the texts in this
